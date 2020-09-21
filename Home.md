@@ -17,7 +17,7 @@ As of now our current list of functionalities include three major roles who must
 *     should be able to see what students registered for an event
 *     Administrator should be able to generate reports.
 *     Should be able to manipulate users in database
-**2. Student Users of app**
+**2. Community Users of app**
 *     should be able to view where to recycle/dispose of objects on campus through search bar and common materials page 
 *     should be able to access tcnj policies and on campus recycling resources
 *     should be able to report any issues regarding app 
